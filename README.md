@@ -284,4 +284,4 @@ No other configuration is required — the app reads from `os.getenv()` via `pyt
 
 ---
 
-*IBM SkillsBuild × Edunet Foundation — Agentic AI Internship, 2025*
+*IBM SkillsBuild × Edunet Foundation — Agentic AI Internship, 2026*
