@@ -1,3 +1,4 @@
 streamlit==1.42.0
 ibm-watsonx-ai==1.1.15
 python-dotenv==1.0.1
+numpy<2
