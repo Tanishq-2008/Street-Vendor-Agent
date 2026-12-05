@@ -86,10 +86,10 @@ def _load_docs():
 # Sidebar — Configuration & Status
 # ---------------------------------------------------------------------------
 with st.sidebar:
-    st.image(
-        "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
-        width=80,
-    )
+    # st.image(
+    #     "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
+    #     width=80,
+    # )
     st.title("🛒 Street Vendor\nDigitalization Agent")
     st.caption("Powered by IBM watsonx.ai")
 
@@ -120,7 +120,7 @@ with st.sidebar:
     st.markdown(
         "<div style='font-size:0.75rem; color:#6b7280;'>"
         "IBM SkillsBuild × Edunet Foundation<br>"
-        "Internship Project — 2025"
+        "Internship Project — 2026"
         "</div>",
         unsafe_allow_html=True,
     )
